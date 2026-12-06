@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: ticketing-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ticketing_db
+    username: ticketing_user
+    password: ticketing_pass
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
